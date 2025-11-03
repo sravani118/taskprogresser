@@ -1,0 +1,118 @@
+.task-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+.task-card:hover {
+  border-color: #d1d5db;
+}
+
+.task-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.task-title {
+  font-weight: 600;
+  font-size: 15px;
+  color: #111827;
+}
+
+.task-desc {
+  font-size: 13px;
+  color: #4b5563;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.task-meta {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.task-priority {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.task-date {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background-color: #f1f5f9;
+  color: #1e3a8a;
+  font-size: 12px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #ef4444;
+  transition: color 0.2s;
+}
+
+.delete-btn:hover {
+  color: #b91c1c;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  flex: 1;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #ffffff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Flat solid colors for each state */
+.todo-btn {
+  background-color: #3b82f6;
+}
+.todo-btn:hover {
+  background-color: #2563eb;
+}
+
+.progress-btn {
+  background-color: #facc15;
+  color: #78350f;
+}
+.progress-btn:hover {
+  background-color: #eab308;
+}
+
+.completed-btn {
+  background-color: #22c55e;
+}
+.completed-btn:hover {
+  background-color: #16a34a;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .task-buttons {
+    flex-direction: column;
+  }
+}

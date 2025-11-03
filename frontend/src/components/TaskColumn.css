@@ -1,0 +1,36 @@
+.task-column {
+  flex: 1 1 320px; /* responsive width */
+  max-width: 400px;
+  min-width: 300px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.task-column:hover {
+  border-color: #cbd5e1;
+}
+
+/* Column titles */
+.column-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+/* Empty text */
+.empty-text {
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}

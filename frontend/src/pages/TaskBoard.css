@@ -1,0 +1,100 @@
+/* ===== Task Board Layout (Full Width) ===== */
+.taskboard-container {
+  width: 100vw;            /* full screen width */
+  min-height: 100%;        /* flexible height */
+  background-color: #f5f7fa;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.taskboard-container h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ===== Analytics Section (like screenshot) ===== */
+.analytics {
+  width: 60%;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.analytics p {
+  font-size: 15px;
+  color: #1e293b;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.analytics span {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+/* Progress bar container */
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background-color: #e5e7eb;
+  border-radius: 7px;
+  margin: 10px 0 8px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #15803d;
+  border-radius: 7px;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+  text-align: right;
+}
+
+/* ===== Kanban Columns Layout ===== */
+.kanban-columns {
+  display: flex;
+  justify-content: space-between;     /* evenly spaced columns */
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: clamp(1rem, 2vw, 2.5rem);      /* responsive gaps */
+  width: 95%;                         /* fill most of the screen */
+  margin: 0 auto;
+  overflow-x: auto;                   /* scrollable horizontally */
+  padding-bottom: 30px;
+  box-sizing: border-box;
+}
+
+/* Scrollbar styling */
+.kanban-columns::-webkit-scrollbar {
+  height: 8px;
+}
+.kanban-columns::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 4px;
+}
+
+/* ===== Loading State ===== */
+.loading {
+  font-size: 16px;
+  color: #475569;
+  margin-top: 10px;
+}
